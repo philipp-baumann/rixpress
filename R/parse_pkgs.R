@@ -490,7 +490,7 @@ adjust_import <- function(old_import, new_import, project_path = ".") {
   invisible(NULL)
 }
 
-#' Add an import statement to Python files in the _rixpress folder matching a
+#' Add an import statement to Python files in the `_rixpress` folder matching a
 #' Nix environment name
 #'
 #' This function appends a specified import statement to the end of each Python
