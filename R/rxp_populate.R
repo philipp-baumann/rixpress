@@ -29,7 +29,7 @@
 #'   `rxp_make()` for more details.
 #'
 #' @return Nothing, writes a file called `pipeline.nix` with the Nix code to
-#'   build the pipeline, as well as folder called _rixpress with required
+#'   build the pipeline, as well as folder called `_rixpress` with required
 #'   internal files.
 #'
 #' @details
