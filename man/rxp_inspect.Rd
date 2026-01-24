@@ -20,14 +20,7 @@ their paths in the /nix/store, and their build outputs.
 }
 \description{
 Returns a data frame with four columns:
-- derivation: the name of the derivation
-- build_success: whether the build was successful or not
-- path: the path of this derivation in the Nix store
-- output: the output, if this derivation was built successfully.
-Empty outputs mean that this derivation was not built
-successfully. Several outputs for a single derivation
-are possible.
-In the \code{derivation} column you will find an object called \code{all-derivations}.
+- \verb{derivation``: the name of the derivation - }build_success\verb{: whether the build was successful or not - }path\verb{: the path of this derivation in the Nix store - }output\verb{: the output, if this derivation was built successfully. Empty outputs mean that this derivation was not built successfully. Several outputs for a single derivation are possible. In the }derivation\verb{column you will find an object called}all-derivations`.
 This object is generated automatically for internal purposes, and you can
 safely ignore it.
 }
