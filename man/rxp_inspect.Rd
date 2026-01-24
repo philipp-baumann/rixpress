@@ -26,14 +26,14 @@ safely ignore it.
 }
 \examples{
 \dontrun{
-  # Inspect the most recent build
-  build_results <- rxp_inspect()
+# Inspect the most recent build
+build_results <- rxp_inspect()
 
-  # Inspect a specific build log
-  build_results <- rxp_inspect(which_log = "20250510")
+# Inspect a specific build log
+build_results <- rxp_inspect(which_log = "20250510")
 
-  # Check which derivations failed
-  failed <- subset(build_results, !build_success)
+# Check which derivations failed
+failed <- subset(build_results, !build_success)
 }
 }
 \seealso{

@@ -82,14 +82,14 @@ rxp_list_logs <- function(project_path = ".") {
 #'   their paths in the /nix/store, and their build outputs.
 #' @examples
 #' \dontrun{
-#'   # Inspect the most recent build
-#'   build_results <- rxp_inspect()
+#' # Inspect the most recent build
+#' build_results <- rxp_inspect()
 #'
-#'   # Inspect a specific build log
-#'   build_results <- rxp_inspect(which_log = "20250510")
+#' # Inspect a specific build log
+#' build_results <- rxp_inspect(which_log = "20250510")
 #'
-#'   # Check which derivations failed
-#'   failed <- subset(build_results, !build_success)
+#' # Check which derivations failed
+#' failed <- subset(build_results, !build_success)
 #' }
 #' @export
 rxp_inspect <- function(project_path = ".", which_log = NULL) {
